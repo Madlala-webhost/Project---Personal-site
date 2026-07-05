@@ -1,0 +1,9 @@
+.background-img {
+background-image: url(./images/underwater-img.jpg);
+background-size: cover;
+height: 500px;
+background-position-y: -20px;
+}
+.border-radius{
+    border-radius: 50%;
+}
